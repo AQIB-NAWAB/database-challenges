@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="772" viewBox="0 0 780 772" font-family="Arial, sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="12" y="26" font-size="16" font-weight="bold" fill="#111">A holds a lock for 300 ms. Does B wait?</text>
+<text x="12" y="82" font-weight="bold" fill="#111">sqlite same: A</text>
+<text x="12" y="138" font-weight="bold" fill="#111">sqlite same: B</text>
+<text x="12" y="194" font-weight="bold" fill="#111">sqlite other: A</text>
+<text x="12" y="250" font-weight="bold" fill="#111">sqlite other: B</text>
+<text x="12" y="306" font-weight="bold" fill="#111">postgres same: A</text>
+<text x="12" y="362" font-weight="bold" fill="#111">postgres same: B</text>
+<text x="12" y="418" font-weight="bold" fill="#111">postgres other: A</text>
+<text x="12" y="474" font-weight="bold" fill="#111">postgres other: B</text>
+<text x="12" y="530" font-weight="bold" fill="#111">mysql same: A</text>
+<text x="12" y="586" font-weight="bold" fill="#111">mysql same: B</text>
+<text x="12" y="642" font-weight="bold" fill="#111">mysql other: A</text>
+<text x="12" y="698" font-weight="bold" fill="#111">mysql other: B</text>
+<rect x="110.86838534599728" y="60" width="272.6729986431479" height="36" rx="4" fill="#1f7a4d"/>
+<text x="116.86838534599728" y="82" fill="#fff">claimed it</text>
+<rect x="122.15739484396201" y="116" width="283.9620081411126" height="36" rx="4" fill="#b9770e"/>
+<text x="128.157394843962" y="138" fill="#fff">waits</text>
+<rect x="406.11940298507466" y="116" width="2.605156037991833" height="36" rx="4" fill="#34495e"/>
+<rect x="110" y="172" width="277.8833107191316" height="36" rx="4" fill="#1f7a4d"/>
+<text x="116" y="194" fill="#fff">claimed it</text>
+<rect x="113.47354138398914" y="228" width="365.5902306648576" height="36" rx="4" fill="#b9770e"/>
+<text x="119.47354138398914" y="250" fill="#fff">waits</text>
+<rect x="479.0637720488467" y="228" width="270.9362279511533" height="36" rx="4" fill="#1f7a4d"/>
+<text x="485.0637720488467" y="250" fill="#fff">claimed it</text>
+<rect x="110" y="284" width="6.078697421981005" height="36" rx="4" fill="#b9770e"/>
+<rect x="116.078697421981" y="284" width="275.27815468113977" height="36" rx="4" fill="#1f7a4d"/>
+<text x="122.078697421981" y="306" fill="#fff">claimed it</text>
+<rect x="123.02578018995929" y="340" width="270.06784260515605" height="36" rx="4" fill="#b9770e"/>
+<text x="129.02578018995928" y="362" fill="#fff">waits</text>
+<rect x="393.0936227951153" y="340" width="5.2103120759837225" height="36" rx="4" fill="#34495e"/>
+<rect x="110" y="396" width="6.078697421981005" height="36" rx="4" fill="#b9770e"/>
+<rect x="116.078697421981" y="396" width="272.6729986431479" height="36" rx="4" fill="#1f7a4d"/>
+<text x="122.078697421981" y="418" fill="#fff">claimed it</text>
+<rect x="122.15739484396201" y="452" width="10.420624151967445" height="36" rx="4" fill="#b9770e"/>
+<rect x="132.57801899592945" y="452" width="279.6200814111262" height="36" rx="4" fill="#1f7a4d"/>
+<text x="138.57801899592945" y="474" fill="#fff">claimed it</text>
+<rect x="110" y="508" width="6.947082767978287" height="36" rx="4" fill="#b9770e"/>
+<rect x="116.94708276797829" y="508" width="297.85617367706925" height="36" rx="4" fill="#1f7a4d"/>
+<text x="122.94708276797829" y="530" fill="#fff">claimed it</text>
+<rect x="123.02578018995929" y="564" width="293.51424694708277" height="36" rx="4" fill="#b9770e"/>
+<text x="129.02578018995928" y="586" fill="#fff">waits</text>
+<rect x="416.54002713704205" y="564" width="2.6051560379918897" height="36" rx="4" fill="#34495e"/>
+<rect x="110" y="620" width="6.947082767978287" height="36" rx="4" fill="#b9770e"/>
+<rect x="116.94708276797829" y="620" width="283.0936227951154" height="36" rx="4" fill="#1f7a4d"/>
+<text x="122.94708276797829" y="642" fill="#fff">claimed it</text>
+<rect x="122.15739484396201" y="676" width="7.815468113975584" height="36" rx="4" fill="#b9770e"/>
+<rect x="129.9728629579376" y="676" width="282.225237449118" height="36" rx="4" fill="#1f7a4d"/>
+<text x="135.9728629579376" y="698" fill="#fff">claimed it</text>
+<line x1="110" y1="732" x2="750" y2="732" stroke="#888"/>
+<text x="110" y="748" text-anchor="middle" fill="#555">0 ms</text>
+<text x="269.7829036635007" y="748" text-anchor="middle" fill="#555">184 ms</text>
+<text x="430.4341926729987" y="748" text-anchor="middle" fill="#555">369 ms</text>
+<text x="590.2170963364994" y="748" text-anchor="middle" fill="#555">553 ms</text>
+<text x="750" y="748" text-anchor="middle" fill="#555">737 ms</text>
+</svg>
