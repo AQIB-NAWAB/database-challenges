@@ -15,7 +15,7 @@ const here = import.meta.dirname;
 const RESULTS = path.join(here, "results.md");
 // The safety net: at most one session row per task, checked by the database.
 // YOUR TURN (chapter 1.8): write the CREATE UNIQUE INDEX statement named one_session_per_task.
-export const ONE_SESSION_PER_TASK = "";
+export const ONE_SESSION_PER_TASK = "CREATE UNIQUE INDEX one_session_per_task ON sessions(task_id)";
 // END YOUR TURN
 
 // Insert the same session twice and capture the database's own error.
