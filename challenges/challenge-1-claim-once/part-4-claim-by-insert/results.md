@@ -1,6 +1,6 @@
 # Challenge 1, part 4: claim by insert
 
-Recorded 2026-10-29 12:51 UTC with Node.js 22.22.2, SQLite 3.51.2, PostgreSQL 17.11, MySQL 8.4.13.
+Recorded 2026-12-01 05:57 UTC with Node.js 24.21.0, SQLite 3.53.4, PostgreSQL 17.12, MySQL 8.4.13.
 
 ## The statement on each database
 
@@ -29,6 +29,6 @@ Two watcher processes, 200 tasks, a poll every 50 ms. Each claims by inserting t
 
 | database | tasks | sessions | tasks with two sessions | inserts ignored | owner mismatch |
 | --- | --- | --- | --- | --- | --- |
-| sqlite | 200 | 200 | 0 | 124 | 0 |
-| postgres | 200 | 200 | 0 | 164 | 0 |
-| mysql | 200 | 200 | 0 | 189 | 0 |
+| sqlite | 200 | 200 | 0 | 51 | 0 |
+| postgres | 200 | 200 | 0 | 200 | 0 |
+| mysql | 200 | 200 | 0 | 200 | 0 |

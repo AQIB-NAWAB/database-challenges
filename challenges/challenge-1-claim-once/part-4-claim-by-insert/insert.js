@@ -20,9 +20,9 @@ const RESULTS = path.join(here, "results.md");
 // "Insert, or do nothing if this task already has a session", per database.
 export const INSERT_OR_NOTHING = {
   // YOUR TURN (chapter 1.8): make each INSERT do nothing, instead of failing, when the task already has a session.
-    sqlite: "INSERT INTO sessions (task_id, worker) VALUES ($1, $2)",
-    postgres: "INSERT INTO sessions (task_id, worker) VALUES ($1, $2)",
-    mysql: "INSERT INTO sessions (task_id, worker) VALUES ($1, $2)",
+  sqlite: "INSERT OR IGNORE INTO sessions (task_id, worker) VALUES ($1, $2)",
+  postgres: "INSERT INTO sessions (task_id, worker) VALUES ($1, $2) ON CONFLICT (task_id) DO NOTHING",
+  mysql: "INSERT IGNORE INTO sessions (task_id, worker) VALUES ($1, $2)",
   // END YOUR TURN
 };
 
