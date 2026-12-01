@@ -1,6 +1,6 @@
 # Challenge 1, part 1: the race
 
-Recorded 2026-10-29 12:48 UTC with Node.js 22.22.2, SQLite 3.51.2, PostgreSQL 17.11, MySQL 8.4.13.
+Recorded 2026-12-01 05:35 UTC with Node.js 24.21.0, SQLite 3.53.4, PostgreSQL 17.12, MySQL 8.4.13.
 
 ## Step by step
 
@@ -29,6 +29,6 @@ Two watcher processes started at the same moment. Each polls every 50 ms and rea
 
 | database | tasks | sessions | tasks with two sessions |
 | --- | --- | --- | --- |
-| sqlite | 200 | 348 | 148 |
-| postgres | 200 | 355 | 155 |
-| mysql | 200 | 360 | 160 |
+| sqlite | 200 | 214 | 14 |
+| postgres | 200 | 400 | 200 |
+| mysql | 200 | 382 | 182 |

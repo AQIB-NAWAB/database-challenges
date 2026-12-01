@@ -17,8 +17,12 @@ export async function claimReadThenUpdate(db, taskId, worker) {
 // watcher got there first, the WHERE matches nothing and 0 rows change.
 export async function claimWithCondition(db, taskId, worker) {
   // YOUR TURN (chapter 1.8): check the status inside the UPDATE, and return true only if 1 row changed.
-  await db.run("UPDATE tasks SET status = 'claimed', claimed_by = $1 WHERE id = $2", [worker, taskId]);
-  return true;
+  const changed = await db.run(
+    "UPDATE tasks SET status = 'claimed', claimed_by = $1 WHERE id = $2 AND status = 'pending'",
+    [worker, taskId],
+  );
+
+  return changed === 1;
   // END YOUR TURN
 }
 

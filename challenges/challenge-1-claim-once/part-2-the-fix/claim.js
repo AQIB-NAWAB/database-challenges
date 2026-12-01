@@ -17,7 +17,7 @@ const RESULTS = path.join(here, "results.md");
 const PENDING = "SELECT id, status FROM tasks WHERE status = 'pending' ORDER BY id LIMIT 1";
 // The only line that differs from part 1: "AND status = 'pending'".
 // YOUR TURN (chapter 1.8): add the status check to this UPDATE.
-const CLAIM = "UPDATE tasks SET status = 'claimed', claimed_by = $1 WHERE id = $2";
+const CLAIM = "UPDATE tasks SET status = 'claimed', claimed_by = $1 WHERE id = $2 AND status = 'pending'";
 // END YOUR TURN
 const SESSION = "INSERT INTO sessions (task_id, worker) VALUES ($1, $2)";
 
